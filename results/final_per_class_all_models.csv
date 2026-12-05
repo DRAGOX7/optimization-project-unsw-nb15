@@ -1,0 +1,257 @@
+scenario,model,class,precision,recall
+Historical test,Original,Analysis,0.2333,0.2333
+Historical test,Original,Backdoor,0.0,0.0
+Historical test,Original,DoS,0.265,0.1879
+Historical test,Original,Exploits,0.648,0.7864
+Historical test,Original,Fuzzers,0.7556,0.9097
+Historical test,Original,Generic,0.9347,0.7718
+Historical test,Original,Normal,0.9998,0.9954
+Historical test,Original,Shellcode,0.5952,0.5682
+Historical test,Original,Worms,0.0,0.0
+Historical test,Optimized,Analysis,0.36,0.3
+Historical test,Optimized,Backdoor,0.125,0.1525
+Historical test,Optimized,DoS,0.3308,0.2667
+Historical test,Optimized,Exploits,0.7081,0.7729
+Historical test,Optimized,Fuzzers,0.7717,0.893
+Historical test,Optimized,Generic,0.9198,0.8091
+Historical test,Optimized,Normal,0.9995,0.9954
+Historical test,Optimized,Shellcode,0.5918,0.6591
+Historical test,Optimized,Worms,1.0,0.2
+Historical test,XAI retrained,Analysis,0.37,0.6167
+Historical test,XAI retrained,Backdoor,0.1515,0.0847
+Historical test,XAI retrained,DoS,0.3983,0.2848
+Historical test,XAI retrained,Exploits,0.6704,0.8136
+Historical test,XAI retrained,Fuzzers,0.8049,0.8829
+Historical test,XAI retrained,Generic,0.9234,0.8008
+Historical test,XAI retrained,Normal,0.9998,0.9954
+Historical test,XAI retrained,Shellcode,0.675,0.6136
+Historical test,XAI retrained,Worms,0.0,0.0
+Historical test,XAI optimized,Analysis,0.4074,0.55
+Historical test,XAI optimized,Backdoor,0.2,0.1864
+Historical test,XAI optimized,DoS,0.4262,0.3152
+Historical test,XAI optimized,Exploits,0.6723,0.8068
+Historical test,XAI optimized,Fuzzers,0.8073,0.8829
+Historical test,XAI optimized,Generic,0.9372,0.805
+Historical test,XAI optimized,Normal,0.9998,0.9954
+Historical test,XAI optimized,Shellcode,0.65,0.5909
+Historical test,XAI optimized,Worms,0.0,0.0
+S1 P(X) shift,Original,Analysis,0.2396,0.2054
+S1 P(X) shift,Original,Backdoor,0.2536,0.3125
+S1 P(X) shift,Original,DoS,0.3724,0.2355
+S1 P(X) shift,Original,Exploits,0.6331,0.8144
+S1 P(X) shift,Original,Fuzzers,0.6476,0.8861
+S1 P(X) shift,Original,Generic,0.9456,0.8022
+S1 P(X) shift,Original,Normal,0.9984,0.9724
+S1 P(X) shift,Original,Shellcode,0.5098,0.619
+S1 P(X) shift,Original,Worms,0.0,0.0
+S1 P(X) shift,Optimized,Analysis,0.25,0.2679
+S1 P(X) shift,Optimized,Backdoor,0.2772,0.25
+S1 P(X) shift,Optimized,DoS,0.3826,0.3258
+S1 P(X) shift,Optimized,Exploits,0.663,0.7694
+S1 P(X) shift,Optimized,Fuzzers,0.6195,0.8025
+S1 P(X) shift,Optimized,Generic,0.9115,0.8374
+S1 P(X) shift,Optimized,Normal,0.9987,0.97
+S1 P(X) shift,Optimized,Shellcode,0.4571,0.7619
+S1 P(X) shift,Optimized,Worms,0.625,0.5556
+S1 P(X) shift,XAI retrained,Analysis,0.1875,0.1071
+S1 P(X) shift,XAI retrained,Backdoor,0.2203,0.1161
+S1 P(X) shift,XAI retrained,DoS,0.2988,0.3161
+S1 P(X) shift,XAI retrained,Exploits,0.5995,0.8036
+S1 P(X) shift,XAI retrained,Fuzzers,0.6196,0.7651
+S1 P(X) shift,XAI retrained,Generic,0.894,0.8154
+S1 P(X) shift,XAI retrained,Normal,0.9991,0.9696
+S1 P(X) shift,XAI retrained,Shellcode,0.4672,0.6786
+S1 P(X) shift,XAI retrained,Worms,0.6667,0.2222
+S1 P(X) shift,XAI optimized,Analysis,0.2273,0.1339
+S1 P(X) shift,XAI optimized,Backdoor,0.2941,0.1339
+S1 P(X) shift,XAI optimized,DoS,0.3096,0.3226
+S1 P(X) shift,XAI optimized,Exploits,0.5974,0.8126
+S1 P(X) shift,XAI optimized,Fuzzers,0.627,0.7687
+S1 P(X) shift,XAI optimized,Generic,0.9051,0.8176
+S1 P(X) shift,XAI optimized,Normal,0.9991,0.9696
+S1 P(X) shift,XAI optimized,Shellcode,0.4504,0.7024
+S1 P(X) shift,XAI optimized,Worms,0.6667,0.2222
+S2 P(Y) shift,Original,Analysis,0.2196,0.2327
+S2 P(Y) shift,Original,Backdoor,0.2228,0.2818
+S2 P(Y) shift,Original,DoS,0.4469,0.2599
+S2 P(Y) shift,Original,Exploits,0.6404,0.812
+S2 P(Y) shift,Original,Fuzzers,0.722,0.8786
+S2 P(Y) shift,Original,Generic,0.9655,0.7909
+S2 P(Y) shift,Original,Normal,0.9894,0.9732
+S2 P(Y) shift,Original,Shellcode,0.5833,0.6476
+S2 P(Y) shift,Original,Worms,0.6667,0.0741
+S2 P(Y) shift,Optimized,Analysis,0.2484,0.2484
+S2 P(Y) shift,Optimized,Backdoor,0.3021,0.299
+S2 P(Y) shift,Optimized,DoS,0.4225,0.3333
+S2 P(Y) shift,Optimized,Exploits,0.6727,0.7794
+S2 P(Y) shift,Optimized,Fuzzers,0.7135,0.8258
+S2 P(Y) shift,Optimized,Generic,0.9488,0.8237
+S2 P(Y) shift,Optimized,Normal,0.9951,0.9718
+S2 P(Y) shift,Optimized,Shellcode,0.5153,0.7401
+S2 P(Y) shift,Optimized,Worms,0.65,0.4815
+S2 P(Y) shift,XAI retrained,Analysis,0.172,0.1006
+S2 P(Y) shift,XAI retrained,Backdoor,0.2,0.0928
+S2 P(Y) shift,XAI retrained,DoS,0.3232,0.3333
+S2 P(Y) shift,XAI retrained,Exploits,0.6137,0.8075
+S2 P(Y) shift,XAI retrained,Fuzzers,0.7123,0.7755
+S2 P(Y) shift,XAI retrained,Generic,0.9423,0.7919
+S2 P(Y) shift,XAI retrained,Normal,0.9959,0.9715
+S2 P(Y) shift,XAI retrained,Shellcode,0.5146,0.7004
+S2 P(Y) shift,XAI retrained,Worms,0.7778,0.2593
+S2 P(Y) shift,XAI optimized,Analysis,0.1977,0.1101
+S2 P(Y) shift,XAI optimized,Backdoor,0.2536,0.1203
+S2 P(Y) shift,XAI optimized,DoS,0.3169,0.3228
+S2 P(Y) shift,XAI optimized,Exploits,0.6084,0.8095
+S2 P(Y) shift,XAI optimized,Fuzzers,0.7138,0.773
+S2 P(Y) shift,XAI optimized,Generic,0.9505,0.7955
+S2 P(Y) shift,XAI optimized,Normal,0.9959,0.9715
+S2 P(Y) shift,XAI optimized,Shellcode,0.5047,0.7093
+S2 P(Y) shift,XAI optimized,Worms,0.8571,0.2222
+S3 drift 15%,Original,Analysis,0.1979,0.072
+S3 drift 15%,Original,Backdoor,0.2246,0.1073
+S3 drift 15%,Original,DoS,0.3418,0.1441
+S3 drift 15%,Original,Exploits,0.535,0.5877
+S3 drift 15%,Original,Fuzzers,0.5527,0.663
+S3 drift 15%,Original,Generic,0.8264,0.5557
+S3 drift 15%,Original,Normal,0.8492,0.9662
+S3 drift 15%,Original,Shellcode,0.4118,0.1667
+S3 drift 15%,Original,Worms,0.0,0.0
+S3 drift 15%,Optimized,Analysis,0.175,0.0795
+S3 drift 15%,Optimized,Backdoor,0.2673,0.0934
+S3 drift 15%,Optimized,DoS,0.3409,0.1935
+S3 drift 15%,Optimized,Exploits,0.5606,0.5554
+S3 drift 15%,Optimized,Fuzzers,0.5316,0.6037
+S3 drift 15%,Optimized,Generic,0.8038,0.5854
+S3 drift 15%,Optimized,Normal,0.8491,0.9635
+S3 drift 15%,Optimized,Shellcode,0.3857,0.2143
+S3 drift 15%,Optimized,Worms,0.5,0.0214
+S3 drift 15%,XAI retrained,Analysis,0.1406,0.0341
+S3 drift 15%,XAI retrained,Backdoor,0.2203,0.045
+S3 drift 15%,XAI retrained,DoS,0.2896,0.2043
+S3 drift 15%,XAI retrained,Exploits,0.5067,0.58
+S3 drift 15%,XAI retrained,Fuzzers,0.5331,0.5772
+S3 drift 15%,XAI retrained,Generic,0.7831,0.5662
+S3 drift 15%,XAI retrained,Normal,0.8495,0.9632
+S3 drift 15%,XAI retrained,Shellcode,0.3852,0.1865
+S3 drift 15%,XAI retrained,Worms,0.3333,0.0053
+S3 drift 15%,XAI optimized,Analysis,0.1818,0.0455
+S3 drift 15%,XAI optimized,Backdoor,0.2745,0.0484
+S3 drift 15%,XAI optimized,DoS,0.2941,0.2043
+S3 drift 15%,XAI optimized,Exploits,0.5046,0.5862
+S3 drift 15%,XAI optimized,Fuzzers,0.5414,0.5819
+S3 drift 15%,XAI optimized,Generic,0.7956,0.5697
+S3 drift 15%,XAI optimized,Normal,0.8495,0.9632
+S3 drift 15%,XAI optimized,Shellcode,0.374,0.1944
+S3 drift 15%,XAI optimized,Worms,0.6667,0.0107
+S3 drift 30%,Original,Analysis,0.2083,0.043
+S3 drift 30%,Original,Backdoor,0.1739,0.0545
+S3 drift 30%,Original,DoS,0.2857,0.0949
+S3 drift 30%,Original,Exploits,0.4552,0.4362
+S3 drift 30%,Original,Fuzzers,0.4538,0.4794
+S3 drift 30%,Original,Generic,0.6917,0.3836
+S3 drift 30%,Original,Normal,0.6983,0.9557
+S3 drift 30%,Original,Shellcode,0.3824,0.0929
+S3 drift 30%,Original,Worms,1.0,0.0027
+S3 drift 30%,Optimized,Analysis,0.1833,0.0473
+S3 drift 30%,Optimized,Backdoor,0.198,0.0455
+S3 drift 30%,Optimized,DoS,0.303,0.1356
+S3 drift 30%,Optimized,Exploits,0.472,0.4081
+S3 drift 30%,Optimized,Fuzzers,0.4423,0.4423
+S3 drift 30%,Optimized,Generic,0.6603,0.3966
+S3 drift 30%,Optimized,Normal,0.6989,0.9539
+S3 drift 30%,Optimized,Shellcode,0.35,0.1167
+S3 drift 30%,Optimized,Worms,0.375,0.0082
+S3 drift 30%,XAI retrained,Analysis,0.1719,0.0237
+S3 drift 30%,XAI retrained,Backdoor,0.1525,0.0205
+S3 drift 30%,XAI retrained,DoS,0.2317,0.1288
+S3 drift 30%,XAI retrained,Exploits,0.4315,0.4309
+S3 drift 30%,XAI retrained,Fuzzers,0.4409,0.4203
+S3 drift 30%,XAI retrained,Generic,0.653,0.3894
+S3 drift 30%,XAI retrained,Normal,0.6989,0.9532
+S3 drift 30%,XAI retrained,Shellcode,0.3525,0.1024
+S3 drift 30%,XAI retrained,Worms,0.6667,0.0055
+S3 drift 30%,XAI optimized,Analysis,0.2121,0.0301
+S3 drift 30%,XAI optimized,Backdoor,0.1765,0.0205
+S3 drift 30%,XAI optimized,DoS,0.2415,0.1322
+S3 drift 30%,XAI optimized,Exploits,0.4318,0.4376
+S3 drift 30%,XAI optimized,Fuzzers,0.4456,0.4217
+S3 drift 30%,XAI optimized,Generic,0.6594,0.3894
+S3 drift 30%,XAI optimized,Normal,0.6989,0.9532
+S3 drift 30%,XAI optimized,Shellcode,0.3511,0.1095
+S3 drift 30%,XAI optimized,Worms,0.3333,0.0027
+S3 drift 45%,Original,Analysis,0.1458,0.0234
+S3 drift 45%,Original,Backdoor,0.1812,0.0383
+S3 drift 45%,Original,DoS,0.2806,0.0779
+S3 drift 45%,Original,Exploits,0.3697,0.3173
+S3 drift 45%,Original,Fuzzers,0.3992,0.3668
+S3 drift 45%,Original,Generic,0.487,0.2395
+S3 drift 45%,Original,Normal,0.5511,0.9445
+S3 drift 45%,Original,Shellcode,0.3431,0.0591
+S3 drift 45%,Original,Worms,0.0,0.0
+S3 drift 45%,Optimized,Analysis,0.2083,0.0418
+S3 drift 45%,Optimized,Backdoor,0.1881,0.0291
+S3 drift 45%,Optimized,DoS,0.2803,0.1048
+S3 drift 45%,Optimized,Exploits,0.3835,0.2969
+S3 drift 45%,Optimized,Fuzzers,0.3874,0.3369
+S3 drift 45%,Optimized,Generic,0.4833,0.2573
+S3 drift 45%,Optimized,Normal,0.5517,0.9429
+S3 drift 45%,Optimized,Shellcode,0.3071,0.0726
+S3 drift 45%,Optimized,Worms,0.375,0.0053
+S3 drift 45%,XAI retrained,Analysis,0.125,0.0134
+S3 drift 45%,XAI retrained,Backdoor,0.1356,0.0123
+S3 drift 45%,XAI retrained,DoS,0.2348,0.1091
+S3 drift 45%,XAI retrained,Exploits,0.3427,0.3065
+S3 drift 45%,XAI retrained,Fuzzers,0.3833,0.3178
+S3 drift 45%,XAI retrained,Generic,0.4747,0.251
+S3 drift 45%,XAI retrained,Normal,0.5518,0.9423
+S3 drift 45%,XAI retrained,Shellcode,0.3197,0.0659
+S3 drift 45%,XAI retrained,Worms,0.3333,0.0018
+S3 drift 45%,XAI optimized,Analysis,0.1515,0.0167
+S3 drift 45%,XAI optimized,Backdoor,0.1961,0.0153
+S3 drift 45%,XAI optimized,DoS,0.2353,0.1076
+S3 drift 45%,XAI optimized,Exploits,0.343,0.3113
+S3 drift 45%,XAI optimized,Fuzzers,0.3875,0.319
+S3 drift 45%,XAI optimized,Generic,0.4793,0.251
+S3 drift 45%,XAI optimized,Normal,0.5518,0.9423
+S3 drift 45%,XAI optimized,Shellcode,0.3282,0.0726
+S3 drift 45%,XAI optimized,Worms,0.6667,0.0036
+S4 emerging class,Original,Analysis,0.1797,0.2054
+S4 emerging class,Original,Backdoor,0.1795,0.3125
+S4 emerging class,Original,DoS,0.3106,0.2355
+S4 emerging class,Original,Exploits,0.4703,0.8144
+S4 emerging class,Original,Fuzzers,0.4798,0.8861
+S4 emerging class,Original,Generic,0.9432,0.8022
+S4 emerging class,Original,Normal,0.9984,0.9724
+S4 emerging class,Original,Reconnaissance,0.0,0.0
+S4 emerging class,Original,Shellcode,0.1138,0.619
+S4 emerging class,Original,Worms,0.0,0.0
+S4 emerging class,Optimized,Analysis,0.2,0.2679
+S4 emerging class,Optimized,Backdoor,0.1944,0.25
+S4 emerging class,Optimized,DoS,0.2971,0.3258
+S4 emerging class,Optimized,Exploits,0.4908,0.7694
+S4 emerging class,Optimized,Fuzzers,0.5395,0.8025
+S4 emerging class,Optimized,Generic,0.9093,0.8374
+S4 emerging class,Optimized,Normal,0.9987,0.97
+S4 emerging class,Optimized,Reconnaissance,0.0,0.0
+S4 emerging class,Optimized,Shellcode,0.0976,0.7619
+S4 emerging class,Optimized,Worms,0.625,0.5556
+S4 emerging class,XAI retrained,Analysis,0.1463,0.1071
+S4 emerging class,XAI retrained,Backdoor,0.1688,0.1161
+S4 emerging class,XAI retrained,DoS,0.2322,0.3161
+S4 emerging class,XAI retrained,Exploits,0.4501,0.8036
+S4 emerging class,XAI retrained,Fuzzers,0.5289,0.7651
+S4 emerging class,XAI retrained,Generic,0.8833,0.8154
+S4 emerging class,XAI retrained,Normal,0.9991,0.9696
+S4 emerging class,XAI retrained,Reconnaissance,0.0,0.0
+S4 emerging class,XAI retrained,Shellcode,0.0918,0.6786
+S4 emerging class,XAI retrained,Worms,0.6667,0.2222
+S4 emerging class,XAI optimized,Analysis,0.1807,0.1339
+S4 emerging class,XAI optimized,Backdoor,0.2239,0.1339
+S4 emerging class,XAI optimized,DoS,0.2392,0.3226
+S4 emerging class,XAI optimized,Exploits,0.4501,0.8126
+S4 emerging class,XAI optimized,Fuzzers,0.536,0.7687
+S4 emerging class,XAI optimized,Generic,0.8878,0.8176
+S4 emerging class,XAI optimized,Normal,0.9991,0.9696
+S4 emerging class,XAI optimized,Reconnaissance,0.0,0.0
+S4 emerging class,XAI optimized,Shellcode,0.0935,0.7024
+S4 emerging class,XAI optimized,Worms,0.6667,0.2222

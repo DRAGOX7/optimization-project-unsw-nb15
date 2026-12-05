@@ -1,0 +1,5 @@
+model,Accuracy,Precision,Recall,F1-score
+Original,0.9195,0.4924,0.4947,0.4904
+Optimized,0.9254,0.6452,0.561,0.5714
+XAI retrained,0.9295,0.5548,0.5658,0.5532
+XAI optimized,0.9305,0.5667,0.5703,0.5648

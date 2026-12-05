@@ -1,0 +1,4 @@
+model,threshold,Recon flagged as Unknown %,known wrongly flagged %
+Optimized,0.48,20.0,5.8
+XAI retrained,0.4,15.2,4.67
+XAI optimized,0.4,15.1,4.77

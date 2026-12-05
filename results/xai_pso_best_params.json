@@ -1,0 +1,10 @@
+{
+  "best_params": {
+    "n_estimators": 400,
+    "max_depth": 48,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.4
+  },
+  "best_val_macro_f1": 0.6293
+}

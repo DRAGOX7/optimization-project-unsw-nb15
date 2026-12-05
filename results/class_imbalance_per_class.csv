@@ -1,0 +1,10 @@
+,Current (PSO RF),Class weights + leaf=3,test records
+Analysis,0.3,0.55,60
+Backdoor,0.153,0.22,59
+DoS,0.267,0.23,165
+Exploits,0.773,0.725,295
+Fuzzers,0.893,0.893,299
+Generic,0.809,0.809,241
+Normal,0.995,0.995,4139
+Shellcode,0.659,0.795,44
+Worms,0.2,0.6,5

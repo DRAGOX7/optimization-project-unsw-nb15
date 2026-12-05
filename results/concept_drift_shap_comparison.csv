@@ -1,0 +1,5 @@
+flip_%,accuracy_vs_flipped,macroF1_vs_flipped,accuracy_vs_true,macroF1_vs_true,total_|SHAP|,spearman_vs_0%,top_feature,same_top_feature_%,mean_cosine_vs_0%,same_prediction_%
+0,0.9,0.556,0.9,0.556,0.347,1.0,sttl,100.0,1.0,100.0
+15,0.758,0.361,0.884,0.505,0.353,0.895,sttl,95.3,0.876,95.6
+30,0.594,0.253,0.848,0.45,0.329,0.829,sttl,83.2,0.773,90.0
+45,0.451,0.199,0.783,0.353,0.291,0.811,sttl,61.4,0.672,83.3

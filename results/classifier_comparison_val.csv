@@ -1,0 +1,6 @@
+model,accuracy,macro_precision,macro_recall,macro_F1,train_time_s
+Random Forest,0.9239,0.6285,0.624,0.6249,0.3015
+XGBoost,0.9216,0.6061,0.6103,0.6055,1.3669
+MLP neural network,0.915,0.5117,0.5258,0.5016,3.1092
+SVM (RBF),0.9142,0.544,0.4788,0.4871,2.3474
+Logistic Regression,0.9037,0.4678,0.4478,0.4463,1.249

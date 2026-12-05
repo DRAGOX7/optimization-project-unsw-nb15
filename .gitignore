@@ -1,0 +1,23 @@
+# The new air-quality version is a separate project - not part of this repo
+air_quality/
+
+# Raw UNSW-NB15 files (over GitHub's 100 MB limit) - download them from the UNSW website
+UNSW-NB15_[1-4].csv
+colab/UNSW-NB15_[1-4].csv
+colab/NUSW-NB15_features.csv
+colab/unsw_nb15_raw_data.zip
+
+# Trained Random Forest models (large) - re-created by running the notebooks
+models/rf_*.joblib
+
+# Leftovers from the Colab test run and the submission zip
+colab/data/
+colab/models/
+colab/results/
+colab/xai_datasets/
+colab/project_outputs.zip
+submission/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
